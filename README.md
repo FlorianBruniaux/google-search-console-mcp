@@ -27,10 +27,10 @@ Ask Claude or Codex to analyze your site's latest SEO changes and suggest what t
 Search Console MCP is the open-source connection between your data and your AI assistant. The server retrieves metrics and runs analyses; Claude, Codex or another MCP client explains the findings and proposes corrections. A coding assistant with access to your repository can also help implement the fixes you choose.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/FlorianBruniaux/google-search-console-mcp/main/docs/assets/gsc-mcp-workflow-96.png" width="1100" alt="Search Console MCP workflow with 96 tools: connect Google Search Console, Bing Webmaster Tools and GA4; measure queries, pages and crawls; analyze SEO, content and Core Web Vitals; compare engines; then produce audits, reports and guarded submissions." />
+  <img src="https://raw.githubusercontent.com/FlorianBruniaux/google-search-console-mcp/main/docs/assets/search-console-overview.png" width="1100" alt="Search Console MCP: the caller selects a site, dates and tools; the server retrieves metrics and audits and returns JSON evidence; your assistant proposes fixes; you review changes. Remote writes require caller confirmation. Comparisons do not establish causes, and accepted submissions do not prove indexation." />
 </p>
 
-The diagram covers the 96-tool MCP server. The repository also includes 15 shared Claude/Codex SEO playbooks and a separate opt-in bounded native audit prototype with nine source-review profiles. The [post-1.5.0 recap and release-readiness record](docs/validation/2026-10-11-release-readiness.md) separates merged source features, published package contents and remaining quality checks.
+The diagram separates server analysis, assistant interpretation and human review. See its [source facts, prompt and image provenance](docs/assets/search-console-overview.provenance.md). The repository also includes 15 shared Claude/Codex SEO playbooks and a separate opt-in bounded native audit prototype with nine source-review profiles. The [post-1.5.0 recap and release-readiness record](docs/validation/2026-10-11-release-readiness.md) separates merged source features, published package contents and remaining quality checks.
 
 <p align="center">
   <a href="https://search-console.bruniaux.com/">Website</a> &middot;
