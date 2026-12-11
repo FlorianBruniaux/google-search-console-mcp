@@ -1,4 +1,5 @@
 import json
+import math
 import os
 
 import httpx
@@ -50,6 +51,14 @@ def _crux_api_key() -> str:
 
 def _rate(metric_key: str, p75) -> str:
     if p75 is None:
+        return "unknown"
+    # CrUX encodes decimal CLS percentiles as strings. Convert only for rating,
+    # leaving the provider value unchanged in the response.
+    try:
+        p75 = float(p75)
+    except (TypeError, ValueError):
+        return "unknown"
+    if not math.isfinite(p75):
         return "unknown"
     good, poor = _THRESHOLDS.get(metric_key, (0, 0))
     if p75 <= good:
