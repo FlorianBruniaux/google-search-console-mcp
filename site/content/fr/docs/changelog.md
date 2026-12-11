@@ -2,11 +2,16 @@
 title: "Historique des versions"
 description: "Résumé français des versions de Search Console MCP et lien vers l’historique canonique."
 lang: fr
-lastUpdated: 2026-10-11
+lastUpdated: 2026-12-11
 canonicalEnglish: /docs/changelog/
 ---
 
 Cette page résume les changements utiles aux utilisateurs. L’[historique anglais](/docs/changelog/) reste la source exhaustive.
+
+## Changements non publiés
+
+- Corriger le classement CrUX des percentiles décimaux encodés en chaînes, dont le CLS. Conserver la valeur p75 brute et classer les valeurs invalides ou non finies comme inconnues. Ajouter des tests de régression à partir de réponses fournisseur enregistrées pour les mesures courantes et le parseur d’historique existant.
+- Remplacer l’infographie principale du README par une vue d’ensemble en anglais, sur fond papier et au graphite, du périmètre de l’appelant, des preuves du serveur, des propositions de l’assistant et de la revue humaine. Conserver les illustrations historiques, l’image Gemini native, le prompt public et la provenance liée aux sources. Expliquer la confirmation par l’appelant et les limites de comparaison et d’indexation, sans modifier le comportement d’exécution.
 
 ## Version 1.6.0, 11 octobre 2026
 
