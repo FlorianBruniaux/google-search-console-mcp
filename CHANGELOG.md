@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+<!-- unreleased-updated: 2026-12-11 -->
+
+- Fix CrUX ratings for string-encoded decimal percentiles, including CLS. Preserve raw p75 output and classify invalid or non-finite values as unknown. Add recorded-provider-response regressions for current vitals and the existing history parser.
+
 - Replace the main README infographic with an English paper-and-graphite overview of caller scope, server evidence, assistant proposals and human review. Preserve historical artwork, the native Gemini image, the public prompt and source-linked provenance. Explain caller confirmation and comparison/indexation limits without changing runtime behavior.
 
 ## [1.6.0] - 2026-10-11

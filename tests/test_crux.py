@@ -1,5 +1,6 @@
 import json
 import os
+from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 import pytest
@@ -169,3 +170,46 @@ def test_crux_history_no_api_key_raises(monkeypatch):
     monkeypatch.delenv("CRUX_API_KEY", raising=False)
     with pytest.raises(RuntimeError, match="CRUX_API_KEY"):
         crux_history("https://example.com/")
+
+
+@pytest.mark.parametrize(("p75", "rating"), [
+    ("0.07", "good"),
+    ("0.10", "good"),
+    ("0.15", "needs_improvement"),
+    ("0.25", "needs_improvement"),
+    ("0.26", "poor"),
+])
+def test_rate_cls_accepts_provider_decimal_strings(p75, rating):
+    assert _rate("cumulative_layout_shift", p75) == rating
+
+
+@pytest.mark.parametrize("p75", ["", "not-a-number", "NaN", "Infinity", float("nan"), float("inf")])
+def test_rate_unavailable_or_nonfinite_values_are_unknown(p75):
+    assert _rate("cumulative_layout_shift", p75) == "unknown"
+
+
+def _real_crux_fixture(name):
+    return json.loads((Path(__file__).parent / "fixtures" / "crux" / name).read_text())
+
+
+def test_crux_page_vitals_real_response_preserves_string_cls_and_rates_it():
+    payload = _real_crux_fixture("query_record_phone_2026_12_11.json")
+    with patch("gsc_mcp.tools.crux.httpx.Client", return_value=_make_mock_client(200, payload)):
+        result = json.loads(crux_page_vitals("https://cc.bruniaux.com/", form_factor="PHONE"))
+    assert result["metrics"]["cumulative_layout_shift"] == {"p75": "0.07", "rating": "good"}
+    assert result["metrics"]["largest_contentful_paint"] == {"p75": 1383, "rating": "good"}
+    assert result["metrics"]["interaction_to_next_paint"] == {"p75": 70, "rating": "good"}
+
+
+def test_crux_history_real_response_keeps_nulls_periods_and_string_cls():
+    payload = _real_crux_fixture("query_history_phone_2026_12_11.json")
+    with patch("gsc_mcp.tools.crux.httpx.Client", return_value=_make_mock_client(200, payload)):
+        result = json.loads(crux_history("https://cc.bruniaux.com/", form_factor="PHONE", metric="cumulative_layout_shift"))
+    assert result["weeks"] == 25
+    assert result["history"][0]["p75"] is None
+    assert result["history"][-2]["p75"] == "0.02"
+    assert result["history"][-1] == {
+        "week_start": {"year": 2026, "month": 11, "day": 8},
+        "week_end": {"year": 2026, "month": 12, "day": 5},
+        "p75": "0.15",
+    }
