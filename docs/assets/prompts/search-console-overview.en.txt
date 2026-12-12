@@ -1,0 +1,77 @@
+Create ONE finished technical DATA INFOGRAPHIC for the public open-source project Search Console MCP. Landscape 3:2. English copy only. Explain a workflow with distinct actors, evidence, decisions and limits. Everything needed is below. Do not browse or invent.
+
+EDITORIAL ART DIRECTION
+Warm ivory paper #F3F0E9, warm white cards #FBF9F4, graphite #191B1D, charcoal #292C30, vivid orange #F97316. Strong Barlow Condensed-like bold headings, readable IBM Plex Sans-like body, IBM Plex Mono-like technical labels. Thin dark card borders, modest corners, hard offset shadows, airy gutters, subtle paper grain, small orange industrial brick markers at connector endpoints. Purposeful pencil graphite drawings: a person selecting a scope, a server with source documents, a JSON sheet, a small assistant robot reading evidence, a person reviewing a proposed edit. Drawings stay small and never displace copy. Only the interpretation panel has a saturated orange background, with dark text. No gradients, neon, blue, teal, purple, glossy 3D, stock imagery, decorative charts, logos or badges. Match a precise engineering field guide on paper.
+
+COMPOSITION
+This is a public explanatory poster, never a wireframe. No percentages, measurement guides, coordinates, layout identifiers or construction labels may appear. Large headline at top left, smaller product eyebrow above and subtitle below. Three equal cards across the upper row: CHOOSE SCOPE, FETCH & AUDIT, RETURN EVIDENCE. Below, a wide orange INTERPRET panel at left and a separate REVIEW panel at right. Bottom row has three equal informational cards: EXAMPLE, ACCESS, LIMITS. Thin footer at bottom. All body text must remain comfortably readable when the entire image is displayed at 1000 pixels wide. Use generous outer margins and short lines, do not shrink body copy to fit an oversized drawing.
+
+CLOSED VISIBLE TEXT INVENTORY
+Print each quoted string exactly once. Line wrapping is permitted, wording changes are not.
+
+Eyebrow: "SEARCH CONSOLE MCP"
+Headline: "Your data. Your assistant. Your decisions."
+Subtitle: "Search metrics and page audits, with evidence and limits."
+
+First upper card:
+"01 · CHOOSE SCOPE"
+"Caller: MCP client or gsc-cli"
+"Select site, dates and tools"
+"Use the configured provider access"
+
+Second upper card:
+"02 · FETCH & AUDIT"
+"Server: retrieve and analyze"
+"GSC · Bing · GA4 · CrUX"
+"Public pages · supplied crawl data"
+
+Third upper card:
+"03 · RETURN EVIDENCE"
+"Structured JSON + _meta"
+"Metrics, findings and diagnostics"
+"Check coverage and unavailable fields"
+
+Orange interpretation panel:
+"04 · INTERPRET"
+"Your assistant, outside the server"
+"Explain observations and possible causes"
+"Propose fixes and priorities"
+"Keep hypotheses separate from measured facts"
+
+Separate review panel:
+"05 · REVIEW"
+"You decide what changes"
+"Page edits happen outside the server"
+"Remote writes: caller must obtain confirmation"
+"Report the returned API status"
+
+Bottom example card:
+"EXAMPLE · FEW CLICKS"
+"A page gets impressions but few clicks"
+"Inspect its title and description"
+"Assistant proposes an edit for review"
+
+Bottom access card:
+"ACCESS"
+"Configure only the providers you use"
+"Public-page audits need no Google login"
+"Recurring checks need a scheduler"
+
+Bottom limits card:
+"LIMITS"
+"Comparisons do not establish causes"
+"Google and Bing positions stay separate"
+"Acceptance does not prove indexation"
+
+Footer: "Public source: main · d0d039f · No guaranteed ranking gains"
+
+EXACT DIRECTED CONNECTORS
+Exactly four arrows in the whole image. No loops or return arrows.
+CHOOSE SCOPE to FETCH & AUDIT: one rightward arrow between adjacent cards.
+FETCH & AUDIT to RETURN EVIDENCE: one rightward arrow between adjacent cards.
+RETURN EVIDENCE to INTERPRET: one elbow arrow descending into the orange panel, using the clear gutter between rows. Route outside every card's text. This connector carries returned evidence to the assistant.
+INTERPRET to REVIEW: one rightward arrow between these panels. This connector carries proposals to the user.
+All three bottom cards are explanatory callouts without connectors. No arrow from REVIEW to any data source. No arrows within icons. No additional decision diamonds, output stamps or success charts. The review card describes a human decision, not an automatic submission.
+
+FACTUAL BOUNDARIES
+The normal server retrieves metrics and runs analyses. The external assistant explains results and proposes changes. The user reviews them. MCP and shell are alternative calling interfaces, not consecutive processing stages. Providers are configured independently, not all mandatory. Remote writes depend on caller confirmation protocol; do not imply a universal server-enforced approval gate. Accepted submissions do not establish crawling, indexation or ranking effects. The few-clicks example is an illustrative supported workflow, not a measured improvement. Do not add a tool count, performance number, certainty percentage, experimental native audit capability, private organization, person, path, key, invented guarantee or claim of autonomous site correction. Only the closed inventory is visible, including the footer. Instruction headings, palette codes and layout words are never printed.

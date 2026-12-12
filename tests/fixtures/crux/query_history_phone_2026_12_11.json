@@ -1,0 +1,937 @@
+{
+  "record": {
+    "key": {
+      "formFactor": "PHONE",
+      "url": "https://cc.bruniaux.com/"
+    },
+    "metrics": {
+      "cumulative_layout_shift": {
+        "histogramTimeseries": [
+          {
+            "start": "0.00",
+            "end": "0.10",
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.7727,
+              0.7474
+            ]
+          },
+          {
+            "start": "0.10",
+            "end": "0.25",
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.0412,
+              0.0577
+            ]
+          },
+          {
+            "start": "0.25",
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.186,
+              0.1949
+            ]
+          }
+        ],
+        "percentilesTimeseries": {
+          "p75s": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "0.02",
+            "0.15"
+          ]
+        }
+      },
+      "experimental_time_to_first_byte": {
+        "histogramTimeseries": [
+          {
+            "start": 0,
+            "end": 800,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.792,
+              0.7827
+            ]
+          },
+          {
+            "start": 800,
+            "end": 1800,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.1555,
+              0.162
+            ]
+          },
+          {
+            "start": 1800,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.0525,
+              0.0554
+            ]
+          }
+        ],
+        "percentilesTimeseries": {
+          "p75s": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            718,
+            729
+          ]
+        }
+      },
+      "first_contentful_paint": {
+        "histogramTimeseries": [
+          {
+            "start": 0,
+            "end": 1800,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.8882,
+              0.8857
+            ]
+          },
+          {
+            "start": 1800,
+            "end": 3000,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.0666,
+              0.0691
+            ]
+          },
+          {
+            "start": 3000,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.0452,
+              0.0453
+            ]
+          }
+        ],
+        "percentilesTimeseries": {
+          "p75s": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            1170,
+            1187
+          ]
+        }
+      },
+      "interaction_to_next_paint": {
+        "histogramTimeseries": [
+          {
+            "start": 0,
+            "end": 200,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.9552,
+              0.9627
+            ]
+          },
+          {
+            "start": 200,
+            "end": 500,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.0448,
+              0.0373
+            ]
+          },
+          {
+            "start": 500,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0,
+              0
+            ]
+          }
+        ],
+        "percentilesTimeseries": {
+          "p75s": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            70,
+            68
+          ]
+        }
+      },
+      "largest_contentful_paint": {
+        "histogramTimeseries": [
+          {
+            "start": 0,
+            "end": 2500,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.9336,
+              0.9259
+            ]
+          },
+          {
+            "start": 2500,
+            "end": 4000,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.0378,
+              0.043
+            ]
+          },
+          {
+            "start": 4000,
+            "densities": [
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              "NaN",
+              0.0286,
+              0.0311
+            ]
+          }
+        ],
+        "percentilesTimeseries": {
+          "p75s": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            1312,
+            1332
+          ]
+        }
+      }
+    },
+    "collectionPeriods": [
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 5,
+          "day": 24
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 6,
+          "day": 20
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 5,
+          "day": 31
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 6,
+          "day": 27
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 6,
+          "day": 7
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 4
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 6,
+          "day": 14
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 11
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 6,
+          "day": 21
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 18
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 6,
+          "day": 28
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 25
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 5
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 8,
+          "day": 1
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 12
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 8,
+          "day": 8
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 19
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 8,
+          "day": 15
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 7,
+          "day": 26
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 8,
+          "day": 22
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 8,
+          "day": 2
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 8,
+          "day": 29
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 8,
+          "day": 9
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 9,
+          "day": 5
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 8,
+          "day": 16
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 9,
+          "day": 12
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 8,
+          "day": 23
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 9,
+          "day": 19
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 8,
+          "day": 30
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 9,
+          "day": 26
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 9,
+          "day": 6
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 3
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 9,
+          "day": 13
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 10
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 9,
+          "day": 20
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 17
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 9,
+          "day": 27
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 24
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 4
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 31
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 11
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 7
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 18
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 14
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 10,
+          "day": 25
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 21
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 1
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 28
+        }
+      },
+      {
+        "firstDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 8
+        },
+        "lastDate": {
+          "year": 2026,
+          "month": 12,
+          "day": 5
+        }
+      }
+    ]
+  }
+}
